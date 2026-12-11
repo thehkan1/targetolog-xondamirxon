@@ -35,6 +35,7 @@ module.exports = async (req, res) => {
   const name = clean(body.name, 80);
   const phone = clean(body.phone, 30);
   const niche = clean(body.niche, 120);
+  const tariff = clean(body.tariff, 40);
   const lang = clean(body.lang, 4).toUpperCase();
   const page = clean(body.page, 200);
 
@@ -48,6 +49,7 @@ module.exports = async (req, res) => {
     '',
     '👤 Ism: ' + esc(name),
     '📞 Telefon: ' + esc(phone),
+    tariff ? '💳 Tarif: ' + esc(tariff) : null,
     niche ? '💼 Soha / izoh: ' + esc(niche) : null,
     lang ? '🌐 Til: ' + esc(lang) : null,
     '🕒 ' + esc(time),
