@@ -54,14 +54,26 @@ module.exports = async (req, res) => {
     page ? '🔗 ' + esc(page) : null,
   ].filter((l) => l !== null);
 
-  try {
+  const send = async (id) => {
     const r = await fetch('https://api.telegram.org/bot' + token + '/sendMessage', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ chat_id: chatId, text: lines.join('\n'), parse_mode: 'HTML', disable_web_page_preview: true }),
+      body: JSON.stringify({ chat_id: id, text: lines.join('\n'), parse_mode: 'HTML', disable_web_page_preview: true }),
     });
-    const data = await r.json().catch(() => ({}));
-    if (!r.ok || !data.ok) return res.status(502).json({ ok: false, error: 'telegram' });
+    return r.json().catch(() => ({ ok: false }));
+  };
+
+  try {
+    let data = await send(chatId);
+    // Guruh supergroup'ga aylangan bo'lsa, Telegram yangi ID'ni aytadi
+    if (!data.ok && data.parameters && data.parameters.migrate_to_chat_id) {
+      data = await send(data.parameters.migrate_to_chat_id);
+    }
+    // Supergroup ID'si -100 bilan boshlanadi: oddiy ID ishlamasa shuni sinaymiz
+    if (!data.ok && /^-\d+$/.test(chatId) && !chatId.startsWith('-100')) {
+      data = await send('-100' + chatId.slice(1));
+    }
+    if (!data.ok) return res.status(502).json({ ok: false, error: 'telegram' });
   } catch (e) {
     return res.status(502).json({ ok: false, error: 'telegram' });
   }
