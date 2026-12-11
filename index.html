@@ -82,9 +82,22 @@ h3{margin:0;font-family:'Space Grotesk',sans-serif;font-size:26px;line-height:1.
 .cbtns{display:flex;flex-direction:column;gap:12px;flex:0 1 320px}
 .cb{display:flex;align-items:center;gap:12px;min-height:56px;padding:0 22px;border-radius:14px;text-decoration:none;font-weight:600}
 .cb-dark{background:#0D0F12;color:#F2F4F7}.cb-line{border:2px solid #0D0F12;color:#0D0F12}
+.or{margin:22px 0 10px;font-size:14px;font-weight:600;color:#2A3108}
+.cta .cbtns{flex:none;max-width:320px}
+.lead{flex:1 1 340px;min-width:0;max-width:460px;background:#0D0F12;color:#F2F4F7;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:8px}
+.lead h3{font-size:22px;margin:0 0 8px}
+.lead label{font-size:13px;color:#B8C0CC;margin-top:6px}
+.lead input{min-height:50px;border-radius:12px;border:1px solid #39414D;background:#161A20;color:#F2F4F7;font:16px Inter,sans-serif;padding:0 14px;outline:none}
+.lead input:focus{border-color:#C8F135;box-shadow:0 0 0 3px rgba(200,241,53,.25)}
+.lead input[aria-invalid=true]{border-color:#FF8A7A}
+.lead button{margin-top:14px;min-height:54px;border:0;border-radius:12px;background:#C8F135;color:#0D0F12;font:700 16px Inter,sans-serif;cursor:pointer}
+.lead button:disabled{opacity:.6;cursor:wait}
+.lead .msg{margin:6px 0 0;font-size:14px;min-height:20px;color:#C8F135}
+.lead .msg.bad{color:#FF8A7A}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 .foot{margin:28px 0 0;padding-bottom:96px;text-align:center;font-size:13px;color:#8A93A0}
 .fab{position:fixed;right:18px;bottom:18px;display:none;align-items:center;gap:8px;min-height:52px;padding:0 20px;border-radius:999px;background:#C8F135;color:#0D0F12;font-weight:700;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.45);z-index:20}
-@media (max-width:860px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2{grid-template-columns:minmax(0,1fr)}h1{font-size:42px}h2{font-size:32px}.wrap{padding:0 20px}.hero{padding-top:48px}.cta{padding:36px 24px}.fab{display:inline-flex}.hbtn{display:none}.sv{font-size:24px}.stat{padding:18px}.mv{white-space:nowrap}}
+@media (max-width:860px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2{grid-template-columns:minmax(0,1fr)}h1{font-size:42px}h2{font-size:32px}.wrap{padding:0 20px}.hero{padding-top:48px}.cta{padding:36px 24px}.fab{display:inline-flex}.hbtn{display:none}.sv{font-size:24px}.stat{padding:18px}.lead{padding:20px;max-width:none}.cta .cbtns{max-width:none}.mv{white-space:nowrap}}
 @media (max-width:480px){.mgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.logo{font-size:16px}}
 </style>
 </head>
@@ -102,7 +115,7 @@ h3{margin:0;font-family:'Space Grotesk',sans-serif;font-size:26px;line-height:1.
   <div class="badge"><span class="dot"></span>Yangi loyihalarga ochiqman</div>
   <h1>Reklama byudjetingizni <em>lid va sotuvga</em> aylantiraman</h1>
   <p class="lead">Targetolog: Instagram, Facebook va Telegram Ads. Ko'chmas mulk, ta'lim, tibbiyot, turizm va e-commerce loyihalarida ishlaganman. Strategiya, kreativ testlar, landing page va har haftalik hisobot.</p>
-  <div class="row"><a class="btn btn-main js-contact" href="https://t.me/targetolog_xan">Telegram'da yozish →</a><a class="btn btn-ghost" href="#keyslar">Keyslarni ko'rish</a></div>
+  <div class="row"><a class="btn btn-main js-toform" href="#ariza">Bepul audit olish →</a><a class="btn btn-ghost" href="#keyslar">Keyslarni ko'rish</a></div>
 </section>
 <section class="wrap">
   <div class="grid4"><div class="stat"><div class="sv">$50 000+</div><div class="sl">butun faoliyat davomida boshqarilgan byudjet</div></div><div class="stat"><div class="sv">12 000+</div><div class="sl">lid (forma va sayt orqali)</div></div><div class="stat"><div class="sv">6 000+</div><div class="sl">Direct / WhatsApp yozishmalar</div></div><div class="stat"><div class="sv">3,5 mln+</div><div class="sl">odamga yetib borgan reklama</div></div></div>
@@ -203,13 +216,27 @@ h3{margin:0;font-family:'Space Grotesk',sans-serif;font-size:26px;line-height:1.
   <h2>Qanday ishlayman</h2>
   <div class="grid4"><div><div class="sn">01</div><div class="sh">Audit va strategiya</div><p>Biznes, raqobatchilar va auditoriyani o‘rganaman, voronka va byudjetni rejalashtiraman.</p></div><div><div class="sn">02</div><div class="sh">Kreativ va test</div><p>Bir nechta kreativ, matn va auditoriyani parallel test qilaman.</p></div><div><div class="sn">03</div><div class="sh">Optimizatsiya</div><p>Qimmat reklamalarni o‘chirib, ishlayotganlariga byudjetni bosqichma-bosqich oshiraman.</p></div><div><div class="sn">04</div><div class="sh">Hisobot</div><p>Har hafta lid narxi, soni va keyingi qadamlar bilan aniq hisobot.</p></div></div>
 </div></section>
-<section class="wrap">
+<section class="wrap" id="ariza-uz">
   <div class="cta">
-    <div class="ctxt"><h2>Loyihangizni muhokama qilamiz</h2><p>Byudjet, niche va maqsadingizni yozing. Bepul qisqa audit va reklama rejasi bilan javob beraman.</p></div>
-    <div class="cbtns">
+    <div class="ctxt"><h2>Loyihangizni muhokama qilamiz</h2><p>Byudjet, niche va maqsadingizni yozing. Bepul qisqa audit va reklama rejasi bilan javob beraman.</p>
+      <div class="or">yoki to‘g‘ridan-to‘g‘ri yozing:</div>
+      <div class="cbtns">
       <a class="cb cb-dark js-contact" href="https://t.me/targetolog_xan"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C8F135" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg>@targetolog_xan</a>
       <a class="cb cb-line js-contact" href="tel:+998994832303"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D0F12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>+998 99 483 23 03</a>
+      </div>
     </div>
+    <form class="lead" data-lang="uz" novalidate>
+      <h3>Bepul audit uchun ariza</h3>
+      <label for="n-uz">Ismingiz</label>
+      <input id="n-uz" name="name" type="text" autocomplete="name" maxlength="80" required>
+      <label for="p-uz">Telefon raqamingiz</label>
+      <input id="p-uz" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" value="+998 " required>
+      <label for="s-uz">Biznesingiz sohasi (ixtiyoriy)</label>
+      <input id="s-uz" name="niche" type="text" maxlength="120" placeholder="Masalan: stomatologiya, o‘quv markaz">
+      <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit" data-send="Ariza yuborish" data-sending="Yuborilmoqda...">Ariza yuborish</button>
+      <p class="msg" role="status" aria-live="polite" data-ok="Rahmat! Arizangiz qabul qilindi. Tez orada siz bilan bog‘lanaman." data-err="Yuborib bo‘lmadi. Iltimos, Telegram’da yozing: @targetolog_xan" data-badphone="Telefon raqamini to‘liq kiriting" data-badname="Ismingizni kiriting"></p>
+    </form>
   </div>
   <p class="foot">© 2026 Abdunazarov Xondamirxon · Targetolog — Meta va Telegram Ads</p>
 </section>
@@ -219,7 +246,7 @@ h3{margin:0;font-family:'Space Grotesk',sans-serif;font-size:26px;line-height:1.
   <div class="badge"><span class="dot"></span>Открыт для новых проектов</div>
   <h1>Превращаю рекламный бюджет <em>в лиды и продажи</em></h1>
   <p class="lead">Таргетолог: Instagram, Facebook и Telegram Ads. Работал с недвижимостью, образованием, медициной, туризмом и e-commerce. Стратегия, тесты креативов, лендинг и еженедельный отчёт.</p>
-  <div class="row"><a class="btn btn-main js-contact" href="https://t.me/targetolog_xan">Написать в Telegram →</a><a class="btn btn-ghost" href="#keyslar">Смотреть кейсы</a></div>
+  <div class="row"><a class="btn btn-main js-toform" href="#ariza">Получить бесплатный аудит →</a><a class="btn btn-ghost" href="#keyslar">Смотреть кейсы</a></div>
 </section>
 <section class="wrap">
   <div class="grid4"><div class="stat"><div class="sv">$50 000+</div><div class="sl">рекламного бюджета за всё время работы</div></div><div class="stat"><div class="sv">12 000+</div><div class="sl">лидов (формы и сайт)</div></div><div class="stat"><div class="sv">6 000+</div><div class="sl">переписок в Direct / WhatsApp</div></div><div class="stat"><div class="sv">3,5 млн+</div><div class="sl">человек охвачено рекламой</div></div></div>
@@ -320,13 +347,27 @@ h3{margin:0;font-family:'Space Grotesk',sans-serif;font-size:26px;line-height:1.
   <h2>Как я работаю</h2>
   <div class="grid4"><div><div class="sn">01</div><div class="sh">Аудит и стратегия</div><p>Изучаю бизнес, конкурентов и аудиторию, планирую воронку и бюджет.</p></div><div><div class="sn">02</div><div class="sh">Креативы и тесты</div><p>Параллельно тестирую несколько креативов, текстов и аудиторий.</p></div><div><div class="sn">03</div><div class="sh">Оптимизация</div><p>Отключаю дорогие объявления и поэтапно масштабирую рабочие.</p></div><div><div class="sn">04</div><div class="sh">Отчёт</div><p>Каждую неделю — цена и количество лидов и следующие шаги.</p></div></div>
 </div></section>
-<section class="wrap">
+<section class="wrap" id="ariza-ru">
   <div class="cta">
-    <div class="ctxt"><h2>Обсудим ваш проект</h2><p>Напишите бюджет, нишу и цель. Отвечу коротким бесплатным аудитом и планом рекламы.</p></div>
-    <div class="cbtns">
+    <div class="ctxt"><h2>Обсудим ваш проект</h2><p>Напишите бюджет, нишу и цель. Отвечу коротким бесплатным аудитом и планом рекламы.</p>
+      <div class="or">или напишите напрямую:</div>
+      <div class="cbtns">
       <a class="cb cb-dark js-contact" href="https://t.me/targetolog_xan"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C8F135" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg>@targetolog_xan</a>
       <a class="cb cb-line js-contact" href="tel:+998994832303"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0D0F12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>+998 99 483 23 03</a>
+      </div>
     </div>
+    <form class="lead" data-lang="ru" novalidate>
+      <h3>Заявка на бесплатный аудит</h3>
+      <label for="n-ru">Ваше имя</label>
+      <input id="n-ru" name="name" type="text" autocomplete="name" maxlength="80" required>
+      <label for="p-ru">Номер телефона</label>
+      <input id="p-ru" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" value="+998 " required>
+      <label for="s-ru">Сфера бизнеса (необязательно)</label>
+      <input id="s-ru" name="niche" type="text" maxlength="120" placeholder="Например: стоматология, учебный центр">
+      <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit" data-send="Отправить заявку" data-sending="Отправка...">Отправить заявку</button>
+      <p class="msg" role="status" aria-live="polite" data-ok="Спасибо! Заявка принята. Скоро свяжусь с вами." data-err="Не удалось отправить. Напишите в Telegram: @targetolog_xan" data-badphone="Введите номер полностью" data-badname="Введите имя"></p>
+    </form>
   </div>
   <p class="foot">© 2026 Abdunazarov Xondamirxon · Таргетолог — Meta и Telegram Ads</p>
 </section>
@@ -342,7 +383,26 @@ h3{margin:0;font-family:'Space Grotesk',sans-serif;font-size:26px;line-height:1.
   setLang(q==='ru'||q==='uz'?q:(saved||((navigator.language||'').indexOf('ru')===0?'ru':'uz')));
   document.querySelectorAll('[data-set]').forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-set'))})});
   document.querySelectorAll('a[href="#keyslar"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var el=document.getElementById('keyslar-'+root.getAttribute('data-lang'));if(el)el.scrollIntoView({behavior:'smooth'})})});
-  document.querySelectorAll('.js-contact').forEach(function(a){a.addEventListener('click',function(){if(window.fbq){fbq('track','Contact');fbq('track','Lead');}})});
+  document.querySelectorAll('.js-contact').forEach(function(a){a.addEventListener('click',function(){if(window.fbq)fbq('track','Contact')})});
+  document.querySelectorAll('.js-toform').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var el=document.getElementById('ariza-'+root.getAttribute('data-lang'));if(el){el.scrollIntoView({behavior:'smooth'});var i=el.querySelector('input[name=name]');if(i)setTimeout(function(){i.focus({preventScroll:true})},500)}})});
+  document.querySelectorAll('form.lead').forEach(function(f){
+    var btn=f.querySelector('button'),msg=f.querySelector('.msg'),ph=f.querySelector('[name=phone]'),nm=f.querySelector('[name=name]');
+    function say(t,bad){msg.textContent=t;msg.className='msg'+(bad?' bad':'')}
+    ph.addEventListener('input',function(){if(ph.value.indexOf('+')!==0)ph.value='+'+ph.value.replace(/[^0-9 ]/g,'');else ph.value='+'+ph.value.slice(1).replace(/[^0-9 ]/g,'')});
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      nm.removeAttribute('aria-invalid');ph.removeAttribute('aria-invalid');
+      if(!nm.value.trim()){nm.setAttribute('aria-invalid','true');nm.focus();return say(msg.dataset.badname,true)}
+      var d=ph.value.replace(/\D/g,'');
+      if(d.length<12&&!(d.length>=9&&d.indexOf('998')!==0)){ph.setAttribute('aria-invalid','true');ph.focus();return say(msg.dataset.badphone,true)}
+      btn.disabled=true;btn.textContent=btn.dataset.sending;say('');
+      fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:nm.value,phone:ph.value,niche:f.querySelector('[name=niche]').value,website:f.querySelector('[name=website]').value,lang:f.dataset.lang,page:location.href})})
+      .then(function(r){return r.json().catch(function(){return{}}).then(function(j){if(!r.ok||!j.ok)throw 0})})
+      .then(function(){say(msg.dataset.ok);f.reset();ph.value='+998 ';if(window.fbq)fbq('track','Lead')})
+      .catch(function(){say(msg.dataset.err,true)})
+      .then(function(){btn.disabled=false;btn.textContent=btn.dataset.send});
+    });
+  });
 })();
 </script>
 </body>
