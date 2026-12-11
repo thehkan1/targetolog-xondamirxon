@@ -82,6 +82,21 @@ h3{margin:0;font-family:'Space Grotesk',sans-serif;font-size:26px;line-height:1.
 .cbtns{display:flex;flex-direction:column;gap:12px;flex:0 1 320px}
 .cb{display:flex;align-items:center;gap:12px;min-height:56px;padding:0 22px;border-radius:14px;text-decoration:none;font-weight:600}
 .cb-dark{background:#0D0F12;color:#F2F4F7}.cb-line{border:2px solid #0D0F12;color:#0D0F12}
+.pricing{padding-top:88px}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+.plan{position:relative;background:#161A20;border:1px solid #262C35;border-radius:20px;padding:28px;display:flex;flex-direction:column}
+.plan.hot{border-color:#C8F135;box-shadow:0 0 0 1px #C8F135 inset}
+.pop{position:absolute;top:-13px;left:28px;background:#C8F135;color:#0D0F12;font-size:12px;font-weight:700;padding:5px 12px;border-radius:999px}
+.plan h3{font-size:22px}
+.price{margin-top:10px;font:600 44px 'JetBrains Mono',monospace;color:#C8F135;letter-spacing:-.02em}
+.price span{font:500 15px Inter,sans-serif;color:#9AA3AF;margin-left:6px;letter-spacing:0}
+.plan dl{margin:20px 0 24px;flex:1}
+.plan dt{font-size:12px;color:#8A93A0;margin-top:12px}
+.plan dd{margin:2px 0 0;font-size:15px;color:#E3E7EC}
+.pbtn{display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:12px;border:1px solid #39414D;color:#F2F4F7;font-weight:600;text-decoration:none}
+.plan.hot .pbtn{background:#C8F135;color:#0D0F12;border-color:#C8F135}
+.terms{margin:24px 0 0;padding-left:20px;color:#9AA3AF;font-size:14px;display:grid;gap:6px}
+.leadform select{min-height:50px;border-radius:12px;border:1px solid #39414D;background:#161A20;color:#F2F4F7;font:16px Inter,sans-serif;padding:0 12px}
 .or{margin:22px 0 10px;font-size:14px;font-weight:600;color:#2A3108}
 .cta .cbtns{flex:none;max-width:320px}
 .leadform{flex:1 1 340px;min-width:0;max-width:460px;background:#0D0F12;color:#F2F4F7;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:8px}
@@ -97,7 +112,7 @@ h3{margin:0;font-family:'Space Grotesk',sans-serif;font-size:26px;line-height:1.
 .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 .foot{margin:28px 0 0;padding-bottom:96px;text-align:center;font-size:13px;color:#8A93A0}
 .fab{position:fixed;right:18px;bottom:18px;display:none;align-items:center;gap:8px;min-height:52px;padding:0 20px;border-radius:999px;background:#C8F135;color:#0D0F12;font-weight:700;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.45);z-index:20}
-@media (max-width:860px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2{grid-template-columns:minmax(0,1fr)}h1{font-size:42px}h2{font-size:32px}.wrap{padding:0 20px}.hero{padding-top:48px}.cta{padding:36px 24px}.fab{display:inline-flex}.hbtn{display:none}.sv{font-size:24px}.stat{padding:18px}.leadform{padding:20px;max-width:none}.cta .cbtns{max-width:none}.mv{white-space:nowrap}}
+@media (max-width:860px){.plans{grid-template-columns:minmax(0,1fr);gap:28px}.price{font-size:36px}.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2{grid-template-columns:minmax(0,1fr)}h1{font-size:42px}h2{font-size:32px}.wrap{padding:0 20px}.hero{padding-top:48px}.cta{padding:36px 24px}.fab{display:inline-flex}.hbtn{display:none}.sv{font-size:24px}.stat{padding:18px}.leadform{padding:20px;max-width:none}.cta .cbtns{max-width:none}.mv{white-space:nowrap}}
 @media (max-width:480px){.mgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.logo{font-size:16px}}
 </style>
 </head>
@@ -222,6 +237,31 @@ h3{margin:0;font-family:'Space Grotesk',sans-serif;font-size:26px;line-height:1.
   <h2>Qanday ishlayman</h2>
   <div class="grid4"><div><div class="sn">01</div><div class="sh">Audit va strategiya</div><p>Biznes, raqobatchilar va auditoriyani o‘rganaman, voronka va byudjetni rejalashtiraman.</p></div><div><div class="sn">02</div><div class="sh">Kreativ va test</div><p>Bir nechta kreativ, matn va auditoriyani parallel test qilaman.</p></div><div><div class="sn">03</div><div class="sh">Optimizatsiya</div><p>Qimmat reklamalarni o‘chirib, ishlayotganlariga byudjetni bosqichma-bosqich oshiraman.</p></div><div><div class="sn">04</div><div class="sh">Hisobot</div><p>Har hafta lid narxi, soni va keyingi qadamlar bilan aniq hisobot.</p></div></div>
 </div></section>
+<section class="wrap pricing">
+  <div class="kicker">TARIFLAR</div>
+  <h2>Xizmat narxlari</h2>
+  <p class="sub">Reklama byudjeti alohida to‘lanadi. Narxni ko‘rib, sizga mos tarifni tanlang.</p>
+  <div class="plans"><article class="plan">
+    
+    <h3>Start</h3>
+    <div class="price">$300<span>/oy</span></div>
+    <dl><dt>Kimga</dt><dd>Kichik biznes, birinchi reklama</dd><dt>Platforma</dt><dd>Instagram + Facebook</dd><dt>Kampaniyalar</dt><dd>3 tagacha</dd><dt>Qo‘shimcha</dt><dd>Auditoriya va kreativ testi</dd><dt>Hisobot</dt><dd>Haftada 1 marta</dd></dl>
+    <a class="pbtn js-plan" href="#ariza" data-plan="Start $300">Shu tarifni tanlash</a>
+  </article><article class="plan hot">
+    <span class="pop">Ko‘p tanlanadi</span>
+    <h3>Biznes</h3>
+    <div class="price">$500<span>/oy</span></div>
+    <dl><dt>Kimga</dt><dd>O‘sayotgan biznes, doimiy lid kerak</dd><dt>Platforma</dt><dd>Meta + Telegram Ads</dd><dt>Kampaniyalar</dt><dd>6 tagacha</dd><dt>Qo‘shimcha</dt><dd>Lid-forma yoki landing sozlash, lidlar Telegram guruhga tushadi</dd><dt>Hisobot</dt><dd>Haftada 2 marta</dd></dl>
+    <a class="pbtn js-plan" href="#ariza" data-plan="Biznes $500">Shu tarifni tanlash</a>
+  </article><article class="plan">
+    
+    <h3>Zapusk</h3>
+    <div class="price">$900<span>/oy dan</span></div>
+    <dl><dt>Kimga</dt><dd>Ko‘chmas mulk, kurs, vebinar, katta zapusk</dd><dt>Platforma</dt><dd>Meta + Telegram Ads + to‘liq voronka</dd><dt>Kampaniyalar</dt><dd>Cheklanmagan</dd><dt>Qo‘shimcha</dt><dd>Landing page, Telegram bot, kanal voronkasi, retarget</dd><dt>Hisobot</dt><dd>Har kuni</dd></dl>
+    <a class="pbtn js-plan" href="#ariza" data-plan="Zapusk $900">Shu tarifni tanlash</a>
+  </article></div>
+  <ul class="terms"><li>Reklama byudjeti alohida: Start — kamida $300, Biznes — $500, Zapusk — $1 000 dan.</li><li>Byudjet oyiga $5 000 dan oshsa — xizmat narxi byudjetning 10–15% i.</li><li>Kamida 1 oy, to‘lov oldindan.</li><li>Boshlashdan oldin — bepul audit.</li></ul>
+</section>
 <section class="wrap" id="ariza-uz">
   <div class="cta">
     <div class="ctxt"><h2>Loyihangizni muhokama qilamiz</h2><p>Byudjet, niche va maqsadingizni yozing. Bepul qisqa audit va reklama rejasi bilan javob beraman.</p>
@@ -237,6 +277,8 @@ h3{margin:0;font-family:'Space Grotesk',sans-serif;font-size:26px;line-height:1.
       <input id="n-uz" name="name" type="text" autocomplete="name" maxlength="80" required>
       <label for="p-uz">Telefon raqamingiz</label>
       <input id="p-uz" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" value="+998 " required>
+      <label for="t-uz">Tarif</label>
+      <select id="t-uz" name="tariff"><option value="">Hali bilmayman</option><option value="Start $300">Start — $300/oy</option><option value="Biznes $500">Biznes — $500/oy</option><option value="Zapusk $900">Zapusk — $900/oy dan</option></select>
       <label for="s-uz">Biznesingiz sohasi (ixtiyoriy)</label>
       <input id="s-uz" name="niche" type="text" maxlength="120" placeholder="Masalan: stomatologiya, o‘quv markaz">
       <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -359,6 +401,31 @@ h3{margin:0;font-family:'Space Grotesk',sans-serif;font-size:26px;line-height:1.
   <h2>Как я работаю</h2>
   <div class="grid4"><div><div class="sn">01</div><div class="sh">Аудит и стратегия</div><p>Изучаю бизнес, конкурентов и аудиторию, планирую воронку и бюджет.</p></div><div><div class="sn">02</div><div class="sh">Креативы и тесты</div><p>Параллельно тестирую несколько креативов, текстов и аудиторий.</p></div><div><div class="sn">03</div><div class="sh">Оптимизация</div><p>Отключаю дорогие объявления и поэтапно масштабирую рабочие.</p></div><div><div class="sn">04</div><div class="sh">Отчёт</div><p>Каждую неделю — цена и количество лидов и следующие шаги.</p></div></div>
 </div></section>
+<section class="wrap pricing">
+  <div class="kicker">ТАРИФЫ</div>
+  <h2>Стоимость услуг</h2>
+  <p class="sub">Рекламный бюджет оплачивается отдельно. Посмотрите цены и выберите подходящий тариф.</p>
+  <div class="plans"><article class="plan">
+    
+    <h3>Start</h3>
+    <div class="price">$300<span>/мес</span></div>
+    <dl><dt>Для кого</dt><dd>Малый бизнес, первая реклама</dd><dt>Платформы</dt><dd>Instagram + Facebook</dd><dt>Кампании</dt><dd>до 3</dd><dt>Дополнительно</dt><dd>Тест аудиторий и креативов</dd><dt>Отчёт</dt><dd>1 раз в неделю</dd></dl>
+    <a class="pbtn js-plan" href="#ariza" data-plan="Start $300">Выбрать тариф</a>
+  </article><article class="plan hot">
+    <span class="pop">Чаще выбирают</span>
+    <h3>Biznes</h3>
+    <div class="price">$500<span>/мес</span></div>
+    <dl><dt>Для кого</dt><dd>Растущий бизнес, нужен стабильный поток лидов</dd><dt>Платформы</dt><dd>Meta + Telegram Ads</dd><dt>Кампании</dt><dd>до 6</dd><dt>Дополнительно</dt><dd>Настройка лид-формы или лендинга, заявки приходят в Telegram-группу</dd><dt>Отчёт</dt><dd>2 раза в неделю</dd></dl>
+    <a class="pbtn js-plan" href="#ariza" data-plan="Biznes $500">Выбрать тариф</a>
+  </article><article class="plan">
+    
+    <h3>Zapusk</h3>
+    <div class="price">$900<span>/мес от</span></div>
+    <dl><dt>Для кого</dt><dd>Недвижимость, курсы, вебинары, крупные запуски</dd><dt>Платформы</dt><dd>Meta + Telegram Ads + полная воронка</dd><dt>Кампании</dt><dd>Без ограничений</dd><dt>Дополнительно</dt><dd>Лендинг, Telegram-бот, воронка через канал, ретаргет</dd><dt>Отчёт</dt><dd>Каждый день</dd></dl>
+    <a class="pbtn js-plan" href="#ariza" data-plan="Zapusk $900">Выбрать тариф</a>
+  </article></div>
+  <ul class="terms"><li>Бюджет отдельно: Start — от $300, Biznes — от $500, Zapusk — от $1 000.</li><li>При бюджете выше $5 000 в месяц — 10–15% от бюджета.</li><li>Минимум 1 месяц, оплата вперёд.</li><li>Перед стартом — бесплатный аудит.</li></ul>
+</section>
 <section class="wrap" id="ariza-ru">
   <div class="cta">
     <div class="ctxt"><h2>Обсудим ваш проект</h2><p>Напишите бюджет, нишу и цель. Отвечу коротким бесплатным аудитом и планом рекламы.</p>
@@ -374,6 +441,8 @@ h3{margin:0;font-family:'Space Grotesk',sans-serif;font-size:26px;line-height:1.
       <input id="n-ru" name="name" type="text" autocomplete="name" maxlength="80" required>
       <label for="p-ru">Номер телефона</label>
       <input id="p-ru" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" value="+998 " required>
+      <label for="t-ru">Тариф</label>
+      <select id="t-ru" name="tariff"><option value="">Пока не знаю</option><option value="Start $300">Start — $300/мес</option><option value="Biznes $500">Biznes — $500/мес</option><option value="Zapusk $900">Zapusk — $900/мес от</option></select>
       <label for="s-ru">Сфера бизнеса (необязательно)</label>
       <input id="s-ru" name="niche" type="text" maxlength="120" placeholder="Например: стоматология, учебный центр">
       <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -397,6 +466,7 @@ h3{margin:0;font-family:'Space Grotesk',sans-serif;font-size:26px;line-height:1.
   document.querySelectorAll('a[href="#keyslar"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var el=document.getElementById('keyslar-'+root.getAttribute('data-lang'));if(el)el.scrollIntoView({behavior:'smooth'})})});
   document.querySelectorAll('.js-contact').forEach(function(a){a.addEventListener('click',function(){if(window.fbq)fbq('track','Contact')})});
   document.querySelectorAll('.js-toform').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var el=document.getElementById('ariza-'+root.getAttribute('data-lang'));if(el){el.scrollIntoView({behavior:'smooth'});var i=el.querySelector('input[name=name]');if(i)setTimeout(function(){i.focus({preventScroll:true})},500)}})});
+  document.querySelectorAll('.js-plan').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var l=root.getAttribute('data-lang'),sel=document.getElementById('t-'+l);if(sel)sel.value=a.getAttribute('data-plan');var el=document.getElementById('ariza-'+l);if(el){el.scrollIntoView({behavior:'smooth'});var i=el.querySelector('input[name=name]');if(i)setTimeout(function(){i.focus({preventScroll:true})},500)}if(window.fbq)fbq('track','ViewContent',{content_name:a.getAttribute('data-plan')})})});
   document.querySelectorAll('form.leadform').forEach(function(f){
     var btn=f.querySelector('button'),msg=f.querySelector('.msg'),ph=f.querySelector('[name=phone]'),nm=f.querySelector('[name=name]');
     function say(t,bad){msg.textContent=t;msg.className='msg'+(bad?' bad':'')}
@@ -408,7 +478,7 @@ h3{margin:0;font-family:'Space Grotesk',sans-serif;font-size:26px;line-height:1.
       var d=ph.value.replace(/\D/g,'');
       if(d.length<12&&!(d.length>=9&&d.indexOf('998')!==0)){ph.setAttribute('aria-invalid','true');ph.focus();return say(msg.dataset.badphone,true)}
       btn.disabled=true;btn.textContent=btn.dataset.sending;say('');
-      fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:nm.value,phone:ph.value,niche:f.querySelector('[name=niche]').value,website:f.querySelector('[name=website]').value,lang:f.dataset.lang,page:location.href})})
+      fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:nm.value,phone:ph.value,niche:f.querySelector('[name=niche]').value,tariff:f.querySelector('[name=tariff]').value,website:f.querySelector('[name=website]').value,lang:f.dataset.lang,page:location.href})})
       .then(function(r){return r.json().catch(function(){return{}}).then(function(j){if(!r.ok||!j.ok)throw 0})})
       .then(function(){say(msg.dataset.ok);f.reset();ph.value='+998 ';if(window.fbq)fbq('track','Lead')})
       .catch(function(){say(msg.dataset.err,true)})
